@@ -1,0 +1,23 @@
+{
+  "name": "postscript-interpreter",
+  "version": "1.0.0",
+  "description": "PostScript Interpreter with Dynamic and Lexical Scoping",
+  "main": "interpreter.ts",
+  "scripts": {
+    "test": "ts-node test.ts",
+    "demo": "ts-node scoping-demo.ts",
+    "build": "tsc interpreter.ts"
+  },
+  "keywords": [
+    "postscript",
+    "interpreter",
+    "typescript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^20.19.25",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  }
+}
